@@ -1,0 +1,12 @@
+[submodule "decision_lite"]
+	path = decision_lite
+	url = https://github.com/DTJ-Tran/decision-lite.git
+	branch = initial-import
+[submodule "ladyGraph"]
+	path = ladyGraph
+	url = https://github.com/DTJ-Tran/ladyGraph.git
+	branch = initial-import
+[submodule "ladybug-adbc-rs"]
+	path = ladybug-adbc-rs
+	url = https://github.com/DTJ-Tran/ladybug-adbc-rs.git
+	branch = ladygraph

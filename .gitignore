@@ -1,0 +1,26 @@
+# local model files: large, never committed (see README)
+embedding_model/
+model/
+*.litertlm
+*.tflite
+
+# Python and tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Node (Mintlify docs preview)
+node_modules/
+
+# Claude Code and deepeval: personal tooling, never committed
+.claude/
+.deepeval/
+
+# editor and OS
+.DS_Store
+.idea/
+.vscode/
